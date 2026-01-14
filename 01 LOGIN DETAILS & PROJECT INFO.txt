@@ -1,0 +1,14 @@
+**Database Name: rposystem**
+
+
+**Admin Login Details**
+
+Email	: admin@mail.com
+Password: admin
+
+**Cashier Login Details**
+
+Email	: anudeep@mail.com
+Password: anudeep
+
+
